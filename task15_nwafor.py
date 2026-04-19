@@ -74,7 +74,7 @@ spell = load_spellchecker()
 # --- 3. HEADER & METRICS (TOP LAYOUT) ---
 st.markdown("""
 <div class="app-header">
-    <h1>📝 Lexicon AI: Syntax Auto-Fix</h1>
+    <h1>📝 AI Spell Corrector </h1>
     <p><b>Developer:</b> NWAFOR MICHEAL KOSARACHI | <b>Reg:</b> 20231410322 | FUTO CSC 309 (Task 15)</p>
 </div>
 """, unsafe_allow_html=True)
